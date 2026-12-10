@@ -1,0 +1,3 @@
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob@7.2.3 is a transitive devDependency (jest → test-exclude → glob) and is not bundled into dist/main/index.js by ncc, so it has no impact on the running action. Additionally, upgrading to jest@30 resolves this — jest-config@30 depends on glob@^13.0.6 directly, dropping the glob@7 path entirely."
